@@ -1,20 +1,8 @@
-# Виртуальное окружение
-venv/
-
-# Компилированные файлы Python
+__pycache__/
 *.pyc
 *.pyo
-__pycache__/
-
-# SQLite база данных
+*.db
 *.sqlite3
-
-# Логи
 *.log
-
-# Настройки VS Code
-.vscode/
-
-# Системные файлы Windows
-Thumbs.db
-.DS_Store
+.env
+/static/
