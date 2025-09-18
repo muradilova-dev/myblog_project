@@ -6,3 +6,13 @@ __pycache__/
 *.log
 .env
 /static/
+*.exe
+*.lnk
+*.zip
+*.rar
+*.pdf
+*.xlsx
+desktop.ini
+__pycache__/
+*.pyc
+venv/ 
